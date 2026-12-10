@@ -30,9 +30,12 @@ Aplicação web voltada ao gerenciamento de candidatos dentro de um fluxo de rec
 
 ## Telas e Demonstração
 
+<img src="img\Capturar.PNG" alt="Descrição da imagem" width="">
+<img src="img\Capturar 2.PNG" alt="Descrição da imagem" width="">
+
+
 * **Lista de candidatos:** Visão geral da tabela com os dados do candidato cadastrado, habilidades em destaque e ações de `Editar` e `Remover`.
 * **Modal de novo candidato:** Formulário de entrada com campos estruturados, seleção de sexo, habilidades e ações de `Fechar` e `Salvar`.
-* **Fluxo demonstrado no vídeo:** Inclusão de novo candidato com preenchimento de dados e habilidades, teste de validações em campos inválidos e remoção de registros da listagem.
 
 ## Observações
 
