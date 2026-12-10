@@ -45,7 +45,7 @@ h1 {
 .muted { 
     color: var(--muted); }
 
-/* estilo dos botões */
+
 
 .btn { 
     border-radius: 8px; 
@@ -87,7 +87,7 @@ h1 {
   --bs-btn-active-border-color: var(--line);
 }
 
-/* Lista */
+
 .panel { 
     border: 1px solid var(--line); 
     border-radius: 14px; 
@@ -171,7 +171,7 @@ h1 {
   margin-right: .25rem;
 }
 
-/* Formulário */
+
 
 .modal-content { 
     border: 1px solid var(--line); 
@@ -210,7 +210,6 @@ h1 {
     font-size: .78rem; 
 }
 
-/* Checkbox e radio do Bootstrap em verde, dentro de uma pílula */
 
 .form-check-input:checked { 
     background-color: var(--teal); 

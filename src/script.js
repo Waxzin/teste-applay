@@ -2,7 +2,7 @@
 
 
 const STORAGE_KEY = 'candidatos';
-const IDADE_MINIMA = 16; // const para que candidato precise ter mais de 16 anos
+const IDADE_MINIMA = 16; 
 
 const CANDIDATOS_INICIAIS = [
   { id: "1", cpf: "42604610876", nome: "Lucas Vieira Dias", celular: "11957770782", email: "lvdias98@gmail.com", sexo: "Masculino", nascimento: "01/12/1998", skills: { html: true, css: true, js: true } },
@@ -15,7 +15,7 @@ let idParaRemover = null;
 const candidatoModal = new bootstrap.Modal(document.getElementById('candidatoModal'));
 const removerModal = new bootstrap.Modal(document.getElementById('removerModal'));
 
-/* Local storage */
+
 
 function lerStorage() {
   try {
@@ -30,7 +30,6 @@ function salvarStorage() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(candidatos));
 }
 
-/* Parte de Utilitários diz se os campos são validos */
 const esc = (s) => $('<div>').text(s).html();
 const soNumeros = (s) => String(s).replace(/\D/g, '');
 const formatarCpf = (s) => soNumeros(s).replace(/(\d{3})(\d{3})(\d{3})(\d{2})/, '$1.$2.$3-$4');
@@ -60,7 +59,7 @@ function cpfValido(valor) {
   return true;
 }
 
-/* Campo de validação que estava no código anterior*/
+
 
 function validar(c, nascimentoISO) {
   const e = {};
@@ -87,7 +86,6 @@ function validar(c, nascimentoISO) {
 }
 
 
-/* Função mostrar erros  */
 
 function mostrarErros(erros) {
   $('.is-invalid').removeClass('is-invalid');
@@ -99,9 +97,6 @@ function mostrarErros(erros) {
   });
 }
 
-/* Edição de Modal de cadastro  */
-
-
 function limparFormulario() {
     $('#id, #cpf, #nome, #celular, #email, #nascimento').val('');
     $('#sexoMasculino').prop('checked', true);
@@ -110,8 +105,6 @@ function limparFormulario() {
   mostrarErros({});
 }
 
-
-/* Função Abrir modal  */
 
 function abrirModal(candidato) {
   limparFormulario();
@@ -134,13 +127,10 @@ function abrirModal(candidato) {
 }
 
 
-/* Fechamento de Modal */
-
 function fecharModal() {
   candidatoModal.hide();
 }
 
-/* Salvamento */
 
 function salvar() {
   const id = $('#id').val();
@@ -160,7 +150,6 @@ function salvar() {
     },
   };
 
-  /* Função de Erros  */
   const erros = validar(candidato, nascimentoISO); mostrarErros(erros);
     if (Object.keys(erros).length) return;
 
@@ -177,7 +166,6 @@ function salvar() {
   listarCandidatos();
 }
 
-/* Remover pelo ID + Confirmação */
 function removerCandidato(id) {
   const candidato = candidatos.find((c) => String(c.id) === String(id));
     if (!candidato) return;
@@ -197,7 +185,6 @@ function confirmarRemocao() {
     listarCandidatos();
 }
 
-/* Lista */
 function listarCandidatos() {
   const tabela = document.getElementById('table-body');
 
@@ -230,7 +217,7 @@ function listarCandidatos() {
   filtrar();
 }
 
-// Filtro da tabela
+
 function filtrar() {
   const valor = $('#search').val().toLowerCase();
     $('#candidatos tbody tr').each(function () {
@@ -238,8 +225,6 @@ function filtrar() {
   });
     $('#vazio').toggleClass('d-none', $('#table-body tr:visible').length > 0);
 }
-
-/* Inicialização */
 $(document).ready(function () {
     $('#cpf').mask('000.000.000-00');
     $('#celular').mask('(00) 00000-0000');
@@ -247,8 +232,6 @@ $(document).ready(function () {
 
     $('#search').on('input', filtrar);
 
-  
-    // Limpa o erro do campo assim que a pessoa volta a mexer nele
     $('#candidatoModal').on('input change', 'input', function () {
         const campo = this.id.startsWith('skill') ? 'habilidades' : this.id;
     
@@ -256,15 +239,12 @@ $(document).ready(function () {
         $(`[data-erro="${campo}"]`).text('').removeClass('d-block');
   });
 
-  // Enter dentro dos campos salva, sem recarregar a página
   $('#candidatoModal').on('keydown', 'input', function (ev) {
     if (ev.key === 'Enter') {
       ev.preventDefault();
       salvar();
     }
   });
-
-  // Fechar pelo X, pelo ESC ou clicando fora faz com que o formulario zere
  
   $('#candidatoModal').on('hidden.bs.modal', limparFormulario);
   listarCandidatos();
