@@ -1,0 +1,246 @@
+:root {
+  --teal: #12766a;
+  --teal-dark: #0e5e55;
+  --ink: #10252d;
+  --mint: #eef5f3;
+  --line: #dbe6e3;
+  --muted: #66797e;
+  --bs-body-font-family: 'Instrument Sans', system-ui, sans-serif;
+  --bs-body-color: var(--ink);
+  --bs-body-font-size: .9rem;
+}
+
+.app { 
+    max-width: 1080px; 
+    padding-block: 2rem 4rem; 
+}
+
+.crumb { 
+    font-size: .8rem; 
+    color: var(--muted); 
+    margin-bottom: 1.25rem; 
+}
+
+
+.page-head { 
+    padding-bottom: 1.5rem; 
+    margin-bottom: 1.5rem; 
+    border-bottom: 1px solid var(--line); 
+}
+
+h1 { 
+    font-size: 1.9rem; 
+    font-weight: 600; 
+    letter-spacing: -.02em; 
+    margin: 0 0 .25rem; 
+}
+
+
+.modal-title { 
+    font-size: 1.2rem; 
+    font-weight: 600; 
+    letter-spacing: -.01em; }
+
+
+.muted { 
+    color: var(--muted); }
+
+/* estilo dos botões */
+
+.btn { 
+    border-radius: 8px; 
+    font-weight: 500; 
+    padding: .5rem 1rem; 
+}
+.btn-sm { 
+    padding: .3rem .7rem; 
+    font-size: .8rem; 
+}
+.btn-primary {
+  --bs-btn-bg: var(--teal); 
+  --bs-btn-border-color: var(--teal);
+  --bs-btn-hover-bg: var(--teal-dark); 
+  --bs-btn-hover-border-color: var(--teal-dark);
+  --bs-btn-active-bg: var(--teal-dark); 
+  --bs-btn-active-border-color: var(--teal-dark);
+  --bs-btn-focus-shadow-rgb: 18, 118, 106;
+}
+.btn-ink {
+  --bs-btn-color: #fff; 
+  --bs-btn-bg: var(--ink); 
+  --bs-btn-border-color: var(--ink);
+  --bs-btn-hover-color: #fff; 
+  --bs-btn-hover-bg: #1b3a45; 
+  --bs-btn-hover-border-color: #1b3a45;
+  --bs-btn-active-color: #fff; 
+  --bs-btn-active-bg: #1b3a45;
+  --bs-btn-focus-shadow-rgb: 16, 37, 45;
+}
+.btn-outline-ink {
+  --bs-btn-color: var(--ink); 
+  --bs-btn-border-color: var(--line);
+  --bs-btn-hover-color: var(--ink); 
+  --bs-btn-hover-bg: var(--mint); 
+  --bs-btn-hover-border-color: var(--line);
+  --bs-btn-active-color: var(--ink); 
+  --bs-btn-active-bg: var(--mint); 
+  --bs-btn-active-border-color: var(--line);
+}
+
+/* Lista */
+.panel { 
+    border: 1px solid var(--line); 
+    border-radius: 14px; 
+    overflow: hidden; 
+}
+
+.toolbar { 
+    padding: 1rem; 
+    border-bottom: 1px solid var(--line); 
+}
+    .toolbar .form-control { max-width: 340px; 
+}
+    .table { --bs-table-bg: transparent; 
+}
+   .table th {
+  font-size: .78rem; 
+  font-weight: 500; 
+  color: var(--muted);
+  background: var(--mint); 
+  border-bottom: 1px solid var(--line); 
+  padding: .7rem 1rem; 
+  white-space: nowrap;
+}
+
+.table td { 
+    padding: .85rem 1rem; 
+    border-color: var(--line); 
+    white-space: nowrap; 
+}
+
+.table tbody tr:last-child td { border-bottom: 0; 
+}
+
+.empty { 
+    padding: 2rem 1rem; 
+    text-align: center; 
+    color: var(--muted); 
+    margin: 0; 
+}
+
+
+.who { 
+    display: flex; 
+    align-items: center; 
+    gap: .75rem; 
+}
+
+
+.who strong { 
+    display: block; 
+    font-weight: 600; 
+}
+
+
+.who small { 
+    color: var(--muted); 
+}
+
+.avatar {
+    width: 36px; 
+    height: 36px; 
+    border-radius: 50%; 
+    flex: none; 
+    display: grid; 
+    place-items: center;
+    background: var(--mint); 
+    color: var(--teal); 
+    font-size: .75rem; 
+    font-weight: 600;
+}
+
+
+.chip {
+  display: inline-block; 
+  background: var(--mint); 
+  color: var(--teal-dark);
+  border-radius: 6px; 
+  padding: .15rem .5rem; 
+  font-size: .75rem; 
+  font-weight: 500; 
+  margin-right: .25rem;
+}
+
+/* Formulário */
+
+.modal-content { 
+    border: 1px solid var(--line); 
+    border-radius: 14px; 
+}
+
+.modal-header, .modal-footer { 
+    border-color: var(--line); 
+}
+
+.modal-body { 
+    padding: 1.25rem 1.5rem; 
+}
+
+.form-label { 
+    font-size: .8rem; font-weight: 500; 
+    color: var(--muted); 
+    margin-bottom: .35rem; 
+}
+
+.form-control { border-color: var(--line); 
+    border-radius: 8px; 
+    padding: .55rem .75rem; 
+}
+
+.form-control::placeholder { 
+    color: #a3b2b5; 
+}
+
+.form-control:focus { 
+    border-color: var(--teal); 
+    box-shadow: 0 0 0 .2rem rgba(18, 118, 106, .15); 
+}
+
+.invalid-feedback { 
+    font-size: .78rem; 
+}
+
+/* Checkbox e radio do Bootstrap em verde, dentro de uma pílula */
+
+.form-check-input:checked { 
+    background-color: var(--teal); 
+    border-color: var(--teal); 
+}
+
+.form-check-input:focus { 
+    border-color: var(--teal); 
+    box-shadow: 0 0 0 .2rem rgba(18, 118, 106, .15); 
+}
+
+.form-check.opt {
+  border: 1px solid var(--line); 
+  border-radius: 10px; margin: 0;
+  padding: .55rem .9rem .55rem 2.5rem; 
+  transition: background .15s, border-color .15s;
+}
+
+
+.form-check.opt .form-check-label { 
+    cursor: pointer; 
+}
+
+.form-check.opt:has(:checked) { 
+    background: var(--mint); 
+    border-color: var(--teal); 
+}
+
+@media (max-width: 575px) {
+  h1 { font-size: 1.5rem; }
+  .toolbar 
+  .form-control { max-width: none; }
+}
