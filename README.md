@@ -39,4 +39,4 @@ Aplicação web voltada ao gerenciamento de candidatos dentro de um fluxo de rec
 
 ## Observações
 
-* As tecnologias, dependências, endpoints e instruções de instalação/execução não aparecem nas capturas nem no vídeo, devendo ser preenchidos conforme a estrutura do repositório.
+* As tecnologias, dependências, endpoints e instruções de instalação/execução não aparecem nas capturas, devendo ser preenchidos conforme a estrutura do repositório.
